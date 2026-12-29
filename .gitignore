@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.idea/
+runs/
+data/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.csv
+*.nii
+*.nii.gz
+:memory:.ses

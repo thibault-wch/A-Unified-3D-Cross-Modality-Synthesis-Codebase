@@ -1,0 +1,5 @@
+torch>=2.4.1
+numpy>=1.24
+nibabel>=5.2
+monai==1.5.1
+einops>=0.8
